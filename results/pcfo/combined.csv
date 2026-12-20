@@ -1,0 +1,5 @@
+﻿setting,top1,step_pp,cumulative_pp,source
+uniform,36.354,+0.000,+0.000,quantizers
+adalog_classwise,45.176,+8.822,+8.822,reported
+alpha_0.2,45.634,+0.458,+9.280,reported_and_derived
+pcfo_on,46.314,+0.680,+9.960,research_report

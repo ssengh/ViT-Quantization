@@ -1,0 +1,25 @@
+﻿model,bits,method,top1_2k,top1_3k,top1_4k,mean,delta_pp
+DeiT-T,W4A4,Global random,67.478,67.282,67.394,67.385,--
+DeiT-T,W4A4,Class-wise random,67.298,67.254,67.538,67.363,-0.021
+DeiT-T,W4A4,Class-wise low error,67.360,67.622,67.748,67.577,+0.192
+DeiT-T,W4A4,Class-wise middle error,67.420,67.434,67.526,67.460,+0.075
+DeiT-T,W4A4,Class-wise high error,66.932,67.130,67.360,67.141,-0.244
+DeiT-T,W4A4,Class-wise mixed error,67.550,67.432,67.606,67.529,+0.145
+DeiT-T,W2A3,Global random,40.618,41.950,42.548,41.705,--
+DeiT-T,W2A3,Class-wise random,42.464,43.088,43.766,43.106,+1.401
+DeiT-T,W2A3,Class-wise low error,41.864,42.352,42.906,42.374,+0.669
+DeiT-T,W2A3,Class-wise middle error,42.322,43.102,43.562,42.995,+1.290
+DeiT-T,W2A3,Class-wise high error,41.494,42.586,43.208,42.429,+0.724
+DeiT-T,W2A3,Class-wise mixed error,42.448,43.354,43.804,43.202,+1.497
+DeiT-S,W4A4,Global random,76.800,77.114,77.122,77.012,--
+DeiT-S,W4A4,Class-wise random,76.942,77.214,77.166,77.107,+0.095
+DeiT-S,W4A4,Class-wise low error,76.960,77.170,77.108,77.079,+0.067
+DeiT-S,W4A4,Class-wise middle error,77.138,77.054,77.064,77.085,+0.073
+DeiT-S,W4A4,Class-wise high error,77.104,77.250,77.064,77.139,+0.127
+DeiT-S,W4A4,Class-wise mixed error,77.096,77.250,77.160,77.169,+0.157
+DeiT-S,W2A3,Global random,55.956,58.600,59.952,58.169,--
+DeiT-S,W2A3,Class-wise random,59.974,61.126,61.754,60.951,+2.782
+DeiT-S,W2A3,Class-wise low error,58.970,60.040,61.004,60.005,+1.835
+DeiT-S,W2A3,Class-wise middle error,60.124,61.362,61.372,60.953,+2.783
+DeiT-S,W2A3,Class-wise high error,59.192,60.156,60.724,60.024,+1.855
+DeiT-S,W2A3,Class-wise mixed error,60.120,61.000,61.532,60.884,+2.715

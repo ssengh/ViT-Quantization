@@ -1,0 +1,10 @@
+runs/
+data/
+weights/
+.cache/
+.venv/
+__pycache__/
+*.pt
+*.pth
+*.pyc
+.env

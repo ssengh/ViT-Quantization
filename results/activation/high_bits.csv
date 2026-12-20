@@ -1,0 +1,9 @@
+﻿model,bits,method,top1,delta_pp,top5,delta_top5_pp
+DeiT-T,W6A6,Uniform/Uniform,71.490,0.000,90.734,0.000
+DeiT-T,W6A6,AdaLog/AdaLog,71.828,+0.338,90.798,+0.064
+DeiT-T,W8A8,Uniform/Uniform,71.982,0.000,90.944,0.000
+DeiT-T,W8A8,AdaLog/AdaLog,71.874,-0.108,90.982,+0.038
+DeiT-S,W6A6,Uniform/Uniform,79.554,0.000,94.916,0.000
+DeiT-S,W6A6,AdaLog/AdaLog,79.588,+0.034,94.978,+0.062
+DeiT-S,W8A8,Uniform/Uniform,79.486,0.000,94.916,0.000
+DeiT-S,W8A8,AdaLog/AdaLog,79.426,-0.060,94.910,-0.006

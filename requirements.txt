@@ -1,0 +1,5 @@
+torch==2.6.0
+torchvision==0.21.0
+timm==1.0.14
+numpy==2.2.3
+Pillow==11.1.0

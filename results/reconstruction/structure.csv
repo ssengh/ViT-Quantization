@@ -1,0 +1,12 @@
+﻿bits,method,top1,delta_pp,delta_diagonal_pp,top5
+W2A3,Joint-DPLR,19.508,-0.504,-1.062,42.086
+W2A3,Original LS-ViT 1:1,20.012,0.000,-0.558,43.176
+W2A3,"Anchor, beta=1",20.206,+0.194,-0.364,43.512
+W2A3,"Anchor, held-out gate",20.262,+0.250,-0.308,43.542
+W2A3,Diagonal-only,20.570,+0.558,0.000,43.936
+W2A3,Best fixed weight,20.722,+0.710,+0.152,43.788
+W3A3,Joint-DPLR,48.028,-0.446,-1.154,74.288
+W3A3,Original LS-ViT 1:1,48.474,0.000,-0.708,74.534
+W3A3,"Anchor, beta=1",48.862,+0.388,-0.320,74.768
+W3A3,"Anchor, held-out gate",48.862,+0.388,-0.320,74.702
+W3A3,Diagonal-only,49.182,+0.708,0.000,74.874

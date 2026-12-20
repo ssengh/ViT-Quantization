@@ -1,0 +1,5 @@
+﻿model,bits,fixed_top1,famo_top1,delta_pp
+Swin-T,W3A3,74.728,74.988,0.26
+Swin-T,W4A4,79.708,79.518,-0.19
+DeiT-T,W3A3,55.478,55.108,-0.37
+DeiT-T,W4A4,67.086,67.182,0.096

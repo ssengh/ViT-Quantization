@@ -1,0 +1,13 @@
+﻿model,bits,softmax,gelu_and_scale,top1,delta_pp,top5,delta_top5_pp
+DeiT-T,W2A3,AdaLog,AdaLog + Mean,43.588,0.000,72.304,0.000
+DeiT-T,W2A3,AdaLog,AdaLog + MOSF,43.522,-0.066,72.156,-0.148
+DeiT-T,W2A3,TanQ,AdaLog + MOSF,18.274,-25.314,41.262,-31.042
+DeiT-T,W4A4,AdaLog,AdaLog + Mean,68.492,0.000,89.084,0.000
+DeiT-T,W4A4,AdaLog,AdaLog + MOSF,68.544,+0.052,89.194,+0.110
+DeiT-T,W4A4,TanQ,AdaLog + MOSF,66.280,-2.212,87.954,-1.130
+DeiT-S,W2A3,AdaLog,AdaLog + Mean,60.222,0.000,85.296,0.000
+DeiT-S,W2A3,AdaLog,AdaLog + MOSF,60.332,+0.110,85.206,-0.090
+DeiT-S,W2A3,TanQ,AdaLog + MOSF,39.204,-21.018,66.608,-18.688
+DeiT-S,W4A4,AdaLog,AdaLog + Mean,77.508,0.000,93.936,0.000
+DeiT-S,W4A4,AdaLog,AdaLog + MOSF,77.684,+0.176,93.980,+0.044
+DeiT-S,W4A4,TanQ,AdaLog + MOSF,76.590,-0.918,93.462,-0.474

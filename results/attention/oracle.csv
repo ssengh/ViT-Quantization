@@ -1,0 +1,77 @@
+﻿model,bits,condition,metric,value,ci_excludes_zero
+DeiT-T,W2A3,Near-zero 1%,delta_pp,+0.000,
+DeiT-T,W4A4,Near-zero 1%,delta_pp,-0.040,
+DeiT-S,W2A3,Near-zero 1%,delta_pp,+0.000,
+DeiT-S,W4A4,Near-zero 1%,delta_pp,+0.000,
+DeiT-T,W2A3,Near-one 1%,delta_pp,-27.540,
+DeiT-T,W4A4,Near-one 1%,delta_pp,-35.800,
+DeiT-S,W2A3,Near-one 1%,delta_pp,-42.420,
+DeiT-S,W4A4,Near-one 1%,delta_pp,-42.720,
+DeiT-T,W2A3,Near-one 1% + row normalization,delta_pp,-15.760,
+DeiT-T,W4A4,Near-one 1% + row normalization,delta_pp,-19.280,
+DeiT-S,W2A3,Near-one 1% + row normalization,delta_pp,-27.060,
+DeiT-S,W4A4,Near-one 1% + row normalization,delta_pp,-24.920,
+DeiT-T,W2A3,Row-wise top 1%,delta_pp,-20.220,
+DeiT-T,W4A4,Row-wise top 1%,delta_pp,-25.980,
+DeiT-S,W2A3,Row-wise top 1%,delta_pp,-30.340,
+DeiT-S,W4A4,Row-wise top 1%,delta_pp,-27.720,
+DeiT-T,W2A3,Random count-matched 1%,delta_pp,-1.060,
+DeiT-T,W4A4,Random count-matched 1%,delta_pp,-0.100,
+DeiT-S,W2A3,Random count-matched 1%,delta_pp,+0.620,
+DeiT-S,W4A4,Random count-matched 1%,delta_pp,+0.020,
+DeiT-T,W2A3,Random equal-attention-mass,delta_pp,-17.140,
+DeiT-T,W4A4,Random equal-attention-mass,delta_pp,-16.680,
+DeiT-S,W2A3,Random equal-attention-mass,delta_pp,-18.760,
+DeiT-S,W4A4,Random equal-attention-mass,delta_pp,-12.060,
+DeiT-T,W2A3,AdaLog+MOSF baseline Top-1,top1_pct,47.180,
+DeiT-T,W4A4,AdaLog+MOSF baseline Top-1,top1_pct,73.820,
+DeiT-S,W2A3,AdaLog+MOSF baseline Top-1,top1_pct,66.640,
+DeiT-S,W4A4,AdaLog+MOSF baseline Top-1,top1_pct,87.940,
+DeiT-T,W2A3,Row-sum normalization,delta_pp,-2.340,1
+DeiT-T,W4A4,Row-sum normalization,delta_pp,-0.040,0
+DeiT-S,W2A3,Row-sum normalization,delta_pp,-0.720,0
+DeiT-S,W4A4,Row-sum normalization,delta_pp,-0.300,0
+DeiT-T,W2A3,U restore (underflow),delta_pp,-0.620,0
+DeiT-T,W4A4,U restore (underflow),delta_pp,+0.220,0
+DeiT-S,W2A3,U restore (underflow),delta_pp,-0.040,0
+DeiT-S,W4A4,U restore (underflow),delta_pp,-0.020,0
+DeiT-T,W2A3,S restore,delta_pp,-0.160,0
+DeiT-T,W4A4,S restore,delta_pp,+0.100,0
+DeiT-S,W2A3,S restore,delta_pp,+0.740,0
+DeiT-S,W4A4,S restore,delta_pp,-0.220,0
+DeiT-T,W2A3,U+S restore,delta_pp,-0.380,0
+DeiT-T,W4A4,U+S restore,delta_pp,+0.000,0
+DeiT-S,W2A3,U+S restore,delta_pp,-0.460,0
+DeiT-S,W4A4,U+S restore,delta_pp,-0.360,0
+DeiT-T,W2A3,M restore,delta_pp,+0.140,0
+DeiT-T,W4A4,M restore,delta_pp,-0.240,0
+DeiT-S,W2A3,M restore,delta_pp,+1.340,1
+DeiT-S,W4A4,M restore,delta_pp,+0.040,0
+DeiT-T,W2A3,L restore,delta_pp,-0.480,0
+DeiT-T,W4A4,L restore,delta_pp,-0.060,0
+DeiT-S,W2A3,L restore,delta_pp,+1.780,1
+DeiT-S,W4A4,L restore,delta_pp,+0.180,0
+DeiT-T,W2A3,Highest code restore,delta_pp,+0.060,0
+DeiT-T,W4A4,Highest code restore,delta_pp,-0.280,0
+DeiT-S,W2A3,Highest code restore,delta_pp,+0.760,0
+DeiT-S,W4A4,Highest code restore,delta_pp,-0.440,0
+DeiT-T,W2A3,Top-2 codes restore,delta_pp,+0.480,0
+DeiT-T,W4A4,Top-2 codes restore,delta_pp,-0.640,0
+DeiT-S,W2A3,Top-2 codes restore,delta_pp,+1.220,1
+DeiT-S,W4A4,Top-2 codes restore,delta_pp,+0.120,0
+DeiT-T,W2A3,DOPQ-style top 1% restore,delta_pp,-0.080,0
+DeiT-T,W4A4,DOPQ-style top 1% restore,delta_pp,-0.400,0
+DeiT-S,W2A3,DOPQ-style top 1% restore,delta_pp,+1.160,1
+DeiT-S,W4A4,DOPQ-style top 1% restore,delta_pp,-0.060,0
+DeiT-T,W2A3,Row-wise top 1% restore,delta_pp,-0.580,0
+DeiT-T,W4A4,Row-wise top 1% restore,delta_pp,-0.360,0
+DeiT-S,W2A3,Row-wise top 1% restore,delta_pp,+0.620,0
+DeiT-S,W4A4,Row-wise top 1% restore,delta_pp,+0.260,0
+DeiT-T,W2A3,Row maximum restore,delta_pp,-0.120,0
+DeiT-T,W4A4,Row maximum restore,delta_pp,+0.140,0
+DeiT-S,W2A3,Row maximum restore,delta_pp,+1.280,1
+DeiT-S,W4A4,Row maximum restore,delta_pp,-0.220,0
+DeiT-T,W2A3,U+S+L restore,delta_pp,-0.740,0
+DeiT-T,W4A4,U+S+L restore,delta_pp,+0.100,0
+DeiT-S,W2A3,U+S+L restore,delta_pp,+0.280,0
+DeiT-S,W4A4,U+S+L restore,delta_pp,-0.200,0

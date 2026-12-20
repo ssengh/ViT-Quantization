@@ -1,0 +1,12 @@
+{
+  "end_utc": "2026-12-20T05:56:37+00:00",
+  "predictions_sha256": "f5f7fdbf68d3f715c67ea7c192c2a96be0c1c2904de363b95e09a32906f31cc0",
+  "validation": 50000,
+  "repeat_end_utc": "2026-12-20T13:35:41+00:00",
+  "columns": 13,
+  "comparisons": 650000,
+  "mismatches": 0,
+  "calibration_sha256": "26dd0349be3380d5f379174e1c4a0271b1b04be46574bb1e3c2af96fe2957f49",
+  "ranges_sha256": "f526d4a1ddd546c46b9438646efd7d8ba830f2e09ada8526db18f4329a4a1be0",
+  "paired_sha256": "fe9e696e2442b847b6e5ff43d4ec096a526c366c53a974ccaad852e2b583716e"
+}

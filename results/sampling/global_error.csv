@@ -1,0 +1,25 @@
+﻿model,bits,method,top1,delta_pp,top5
+DeiT-T,W4A4,Low error,67.078,+0.106,88.304
+DeiT-T,W4A4,Middle error,67.044,+0.072,88.098
+DeiT-T,W4A4,High error,66.734,-0.238,88.078
+DeiT-T,W4A4,8-bin mixed (random),66.888,-0.084,88.202
+DeiT-T,W4A4,8-bin mixed (curriculum),66.848,-0.124,88.200
+DeiT-T,W4A4,Random baseline,66.972,0.000,88.304
+DeiT-T,W2A3,Low error,36.462,-1.120,65.270
+DeiT-T,W2A3,Middle error,37.746,+0.164,66.276
+DeiT-T,W2A3,High error,35.138,-2.444,63.086
+DeiT-T,W2A3,8-bin mixed (random),37.270,-0.312,66.236
+DeiT-T,W2A3,8-bin mixed (curriculum),35.550,-2.032,64.544
+DeiT-T,W2A3,Random baseline,37.582,0.000,66.124
+DeiT-S,W4A4,Low error,76.682,-0.168,93.500
+DeiT-S,W4A4,Middle error,76.640,-0.210,93.456
+DeiT-S,W4A4,High error,76.716,-0.134,93.546
+DeiT-S,W4A4,8-bin mixed (random),76.774,-0.076,93.524
+DeiT-S,W4A4,8-bin mixed (curriculum),76.618,-0.232,93.540
+DeiT-S,W4A4,Random baseline,76.850,0.000,93.532
+DeiT-S,W2A3,Low error,50.806,-0.888,77.864
+DeiT-S,W2A3,Middle error,50.696,-0.998,77.698
+DeiT-S,W2A3,High error,48.332,-3.362,74.938
+DeiT-S,W2A3,8-bin mixed (random),50.864,-0.830,78.308
+DeiT-S,W2A3,8-bin mixed (curriculum),50.214,-1.480,77.596
+DeiT-S,W2A3,Random baseline,51.694,0.000,78.404

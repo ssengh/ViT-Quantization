@@ -1,0 +1,13 @@
+﻿model,bits,method,top1,delta_pp,top5,delta_top5_pp,delta_counts
+DeiT-T,W2A3,AdaLog baseline,43.522,0.000,72.156,0.000,--
+DeiT-T,W2A3,AdaLog+ adaptive,43.428,-0.094,72.106,-0.050,9/1/1/1
+DeiT-T,W2A3,Top-Split (delta=0.5),43.366,-0.156,72.094,-0.062,0/0/12/0
+DeiT-T,W4A4,AdaLog baseline,68.544,0.000,89.194,0.000,--
+DeiT-T,W4A4,AdaLog+ adaptive,68.470,-0.074,89.212,+0.018,5/1/4/2
+DeiT-T,W4A4,Top-Split (delta=0.5),68.642,+0.098,89.230,+0.036,0/0/12/0
+DeiT-S,W2A3,AdaLog baseline,60.332,0.000,85.206,0.000,--
+DeiT-S,W2A3,AdaLog+ adaptive,60.288,-0.044,85.190,-0.016,9/2/1/0
+DeiT-S,W2A3,Top-Split (delta=0.5),60.220,-0.112,85.200,-0.006,0/0/12/0
+DeiT-S,W4A4,AdaLog baseline,77.684,0.000,93.980,0.000,--
+DeiT-S,W4A4,AdaLog+ adaptive,77.664,-0.020,94.012,+0.032,2/1/5/4
+DeiT-S,W4A4,Top-Split (delta=0.5),77.616,-0.068,94.068,+0.088,0/0/12/0
